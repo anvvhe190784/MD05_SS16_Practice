@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ecommerce-core-service
+  profiles:
+    active: prod
+  main:
+    banner-mode: off
+server:
+  port: 8080
